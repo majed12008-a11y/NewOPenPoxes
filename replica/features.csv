@@ -1,0 +1,73 @@
+feature,area,priority,original,clone,notes
+Dashboard with real-time inventory indicators,dashboard,must,yes,no,Public features guide
+Inventory browser across facilities and locations,inventory,must,yes,no,Core read flow
+"Search inventory by product, identifier, lot, or location",inventory,must,yes,no,Route and exact syntax not verified
+Product detail and stock card,inventory,must,yes,no,Public features guide
+Transaction history for a product,inventory,must,yes,no,Public features guide
+Track lot number and expiry date,inventory,must,yes,no,Public features guide
+Facility and location hierarchy,locations,must,yes,no,Inferred from warehouse operations
+Create and edit complex products,products,must,yes,no,Public features guide
+Manage product categories and identifiers,products,should,yes,no,Public data model needs verification
+Manage product units and pack sizes,products,should,yes,no,Not directly confirmed
+Record stock adjustment,inventory,must,yes,no,Core stock operation
+Adjust a single lot quantity with reason and comment,inventory,must,yes,no,Public inventory-adjustment guide
+Record stock for a physical count across one or more lots,inventory,must,yes,no,Public inventory-adjustment guide
+Prevent negative or invalid quantity balances,inventory,must,yes,no,Recommended invariant
+Receive inbound stock,receiving,must,yes,no,Official marketing and release context
+Receive partial quantities,receiving,must,yes,no,Release notes mention receiving line behavior
+Receive against purchase or shipment documents,receiving,should,yes,no,Public workflow needs verification
+Create or scan lots during receipt,receiving,must,yes,no,Lot tracking
+Capture expiry during receipt,receiving,must,yes,no,Lot tracking
+Put away received stock,putaway,must,yes,no,Core warehouse flow
+Move stock between locations,transfer,must,yes,no,Core warehouse flow
+Dispatch stock in transit,transfer,must,yes,no,Core stock movement
+Receive transferred stock,transfer,must,yes,no,Core stock movement
+Cancel or reverse a stock movement,inventory,should,yes,no,Audit and correction invariant
+Reorder point monitoring,replenishment,must,yes,no,Official marketing
+Minimum reorder and maximum inventory levels,replenishment,must,yes,no,Location-specific public configuration guide
+Expected lead time and replenishment-period settings,replenishment,should,yes,no,Public inventory-level guide
+Preferred bin and replenishment bin,putaway,should,yes,no,Public inventory-level guide
+Replenishment recommendations,replenishment,should,yes,no,Official marketing
+Purchase requisition list,purchasing,should,yes,no,Supply-chain workflow
+Create purchase requisition,purchasing,should,yes,no,Supply-chain workflow
+Approve purchase requisition,purchasing,should,yes,no,Supply-chain workflow
+Supplier management,supplier,should,yes,no,Supply-chain workflow
+Outbound shipment list,shipping,must,yes,no,Core warehouse flow
+Create shipment,shipping,must,yes,no,Core warehouse flow
+Pick stock for shipment,picking,must,yes,no,Core warehouse flow
+Pack shipment,shipping,should,yes,no,Core warehouse flow
+Ship or dispatch shipment,shipping,must,yes,no,Core warehouse flow
+Track shipment status and destination,shipping,should,yes,no,Official inventory workflow
+Generate and download shipment picklists and delivery documents,shipping,should,yes,no,Public outbound-document guide
+Attach files or URLs to outbound shipments,shipping,should,yes,no,Public outbound-document guide
+Split a shipment,shipping,could,yes,no,Release behavior example
+Cancel shipment,shipping,should,yes,no,Core lifecycle operation
+FEFO allocation,picking,must,yes,no,Official marketing
+Expiry alerts and expired-stock filtering,inventory,must,yes,no,Release notes
+Cold-chain or temperature attributes,cold chain,could,yes,no,Official marketing
+Controlled-substance handling,compliance,could,yes,no,Official marketing; licence and regulation dependent
+Cycle count scheduling,cycle count,must,yes,no,Release notes
+Execute cycle count,cycle count,must,yes,no,Release notes
+Resolve cycle count variance,cycle count,must,yes,no,Inferred audit workflow
+Include inactive products in cycle-count settings,cycle count,should,yes,no,Release notes
+Filter reports and exports,reports,must,yes,no,Core reporting
+Stock reports,reports,must,yes,no,Official supply-chain capability
+Movement reports,reports,must,yes,no,Transaction history
+Consumption reports,reports,should,yes,no,Official marketing
+Forecast replenishment needs,reports,should,yes,no,Official marketing
+CSV or spreadsheet import,data import,must,yes,no,Official documentation and get-started message
+Data validation preview before import,data import,should,yes,no,Recommended safe import behavior
+Import existing products and inventory,data import,must,yes,no,Core onboarding
+Export inventory and operational records,exports,must,yes,no,Common OpenBoxes operation
+Authentication,security,must,yes,no,Administration and login state
+Role-based permissions,security,must,yes,no,Administration and permission states
+Facility and location permissions,security,must,yes,no,Healthcare multi-facility context
+User management,security,must,yes,no,Administration
+Audit trail for inventory changes,audit,must,yes,no,Official marketing
+REST API integration,integrations,should,yes,no,Official marketing
+DHIS2 integration,integrations,could,yes,no,Official marketing
+ERP integration,integrations,could,yes,no,Official marketing
+Barcode and device workflows,hardware,could,yes,no,Hardware integration not confirmed
+Offline operation,offline,could,yes,skip,No public evidence and operationally complex
+Live customer or partner network,network,could,yes,skip,Owned data or third-party network
+OpenBoxes branding and Lift hosting,branding,could,yes,skip,Vendor-owned brand and managed service
